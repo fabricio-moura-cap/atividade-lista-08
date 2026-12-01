@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; }
+#titulo { text-align: center; }
+.descricao { color: #0056b3; }
+/* Seletor por elemento: ex. p {}; classe: .descricao; id: #titulo */
